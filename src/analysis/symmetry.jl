@@ -16,7 +16,8 @@ end
 
 function from_spglib(cell, kinds, title::AbstractString)
     k = kinds[cell.atoms]
-    Crystal(Lattice(Matrix(cell.lattice)), first.(k), [Vec3(p) for p in cell.positions]; title,
+    # .data: in CrystallographyCore 1.0 a Lattice is no longer an AbstractMatrix (no Matrix(lattice))
+    Crystal(Lattice(Matrix(cell.lattice.data)), first.(k), [Vec3(p) for p in cell.positions]; title,
             magmoms=[x[2] for x in k], charges=[x[3] for x in k])
 end
 
