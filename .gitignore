@@ -5,6 +5,7 @@ Manifest-v*.toml
 # Local working notes (not part of the package)
 CLAUDE.md
 handoff_notes.md
+handoff_notes_pending.md
 docs/handoff_archive.md
 
 # Local scratch and download caches of scripts/
